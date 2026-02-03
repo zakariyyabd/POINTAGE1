@@ -1,0 +1,8 @@
+{
+  "name": "sme-depot-pointage",
+  "version": "2.1.0",
+  "description": "Système de pointage professionnel SME AGADIR",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
